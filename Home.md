@@ -21,6 +21,6 @@ The Things Network je otvorenog tipa, slobodna incijativa sa sljedećim svojstvi
 
 *  	Svima koji koriste mrežu dopušteno je da to čine iz bilo kakvog razloga, ograničeni lokalnim zakonima, u potpunosti na svoju svopstvenu odgovornost I shvatajući da su usluge dostupne “takve kakve jesu” I mogu biti ukinute iz bilo kojeg razloga u bilo kom trenutku. Upotreba može biti omogućena svakome, ako su u pitanju klijenti, reklame, neprofitne ili kakvom drugom obliku. Snabdijevači ove mreže nećeo graničavati svoje korisnike ni na koji način.
 
-*  	**Pozivamo Vas da potpišete ovaj Manifest i podržite njegove principe najbolje što možete. **
+*  	**Pozivamo Vas da potpišete ovaj Manifest i podržite njegove principe najbolje što možete.** 
 
  
